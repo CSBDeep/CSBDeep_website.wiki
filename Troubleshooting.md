@@ -1,0 +1,21 @@
+# Out of memory exception/ high memory usage
+
+Executing deep neural networks on big images is memory expensive. We have build techniques to make it possible on common modern hardware. See the wiki page of the specific Fiji command or KNIME workflows for detailed information.
+
+
+# Create an issue
+
+If encounter problems which aren't described in this wiki, you can open an issue in one of the GitHub repositories:
+* [Fiji Plugin Issues](https://github.com/frauzufall/CSBDeep_fiji/issues)
+* [Common Issues](https://github.com/mpicbg-csbd/CSBDeep/issues)
+
+TODO change links when moved
+
+# Tested setups
+
+| Name                   | OS               | CPU              | RAM   | GPU          | CUDA | Tested                        |
+|------------------------|------------------|------------------|-------|--------------|------|-------------------------------|
+| Macbook Pro 2012       | macOS 10.12.6    | 2.7 GHz Core i7  | 16 GB | -            | No   | Fiji Plugins, KNIME workflows |
+| Paperspace ML-in-a-Box | Ubuntu 14.04 LTS | 8 x 2.6 GHz Xeon | 30 GB | Quadro P4000 | Yes  | Fiji Plugins, KNIME workflows |
+
+TODO add other systems
