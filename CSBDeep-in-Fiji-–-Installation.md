@@ -2,8 +2,6 @@
 
 Download Fiji from the [Fiji Download page](https://imagej.net/Fiji/Downloads) and install it by simply unpacking it.
 
-If you experience issues on Windows, we recommend running the plugins from macOS or Linux.
-
 ## CSBDeep Plugin
 
 1. Go to `Help > Update...`
