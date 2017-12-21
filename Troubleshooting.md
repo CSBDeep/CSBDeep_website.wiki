@@ -16,6 +16,7 @@ TODO change links when moved
 | Name                   | OS               | CPU              | RAM   | GPU          | CUDA | Tested                        |
 |------------------------|------------------|------------------|-------|--------------|------|-------------------------------|
 | Macbook Pro 2012       | macOS 10.12.6    | 2.7 GHz Core i7  | 16 GB | -            | No   | Fiji Plugins, KNIME workflows |
+| XMG P406       | Xubuntu 17.04    | 2.6 GHz Core i7  | 32 GB | GeForce GTX 970M (3 GB)            | Yes   | Fiji Plugins |
 | Paperspace ML-in-a-Box | Ubuntu 14.04 LTS | 8 x 2.6 GHz Xeon | 30 GB | Quadro P4000 | Yes  | Fiji Plugins, KNIME workflows |
 
 TODO add other systems
