@@ -12,6 +12,10 @@ The plugin provides a command for every CSBDeep model which are located under `P
 
 You can find more detailed instructions for individual commands below.
 
+# Important Notes
+
+1. Each CARE network should be trained with data for a specific combination of image content (e.g., nuclei, microtubules) and image corruption (camera noise, pixel size, microscope PSF, etc.). Hence, applying trained networks to images that are very dissimilar to the training data could lead to unexpected results. The pretrained networks provided via Fiji and KNIME are meant to showcase our method on the accompanying example data.
+1. Software for generating training data and training of CARE networks will be released soon. This will enable all users to employ CARE on their own image data.
 
 ## 3D Denoising (Tribolium)
 
