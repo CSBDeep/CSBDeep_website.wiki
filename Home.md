@@ -5,7 +5,7 @@ Welcome to the CSBDeep wiki!
 Visit the project website at [http://csbdeep.bioimagecomputing.com](http://csbdeep.bioimagecomputing.com).
 
 # Train and run your models in Python
-The most recent version of CSBDeep is based on Python and can be found on [https://github.com/CSBDeep/CSBDeep](https://github.com/CSBDeep/CSBDeep). Also have a look at the [documentation for CSBDeep in Python](http://csbdeep.bioimagecomputing.com/doc).
+The most recent version of CSBDeep is based on Python and can be found at [https://github.com/CSBDeep/CSBDeep](https://github.com/CSBDeep/CSBDeep). Also have a look at the [documentation for CSBDeep in Python](http://csbdeep.bioimagecomputing.com/doc).
 
 # Fiji Plugins and KNIME Workflows
 
