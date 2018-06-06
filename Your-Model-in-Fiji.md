@@ -1,5 +1,7 @@
 This page describes shortly what you can do to run your own TensorFlow model for data reconstruction in Fiji.
 
+Please be aware that these plugins are currently being updated to match the Python workflow ([src](https://github.com/CSBDeep/CSBDeep), [doc](http://csbdeep.bioimagecomputing.com/doc)).
+
 # Export as SavedModel
 
 You will need to export your trained model as a SavedModel. You can find information on how to do that in the [TensorFlow programmer's guide](https://www.tensorflow.org/programmers_guide/saved_model#apis_to_build_and_load_a_savedmodel)
