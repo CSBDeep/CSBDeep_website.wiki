@@ -4,11 +4,13 @@ See the [Installation Instructions](CSBDeep-in-Fiji-–-Installation) for how to
 
 # Fiji Commands
 
-The plugin provides a command for every CSBDeep model which are located under `Plugins > CSBDeep`.
+The plugin provides a set of CSBDeep model demonstrations which are located under `Plugins > CSBDeep > Demo`.
 
 1. Open an image, yours or one from our provided dataset
 1. Choose a suitable CSBDeep command
 1. Wait until all steps of the computation are completed and the result is displayed
+
+You can also run your own network by using the plugin located under `Plugins > CSBDeep > Run your network`.
 
 You can find more detailed instructions for individual commands below.
 
