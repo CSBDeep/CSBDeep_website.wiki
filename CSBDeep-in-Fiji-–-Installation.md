@@ -29,8 +29,8 @@ Note: TensorFlow GPU in Java is currently only available on Linux.
 Install the NVIDIA requirements to run TensorFlow with GPU support as described in the [TensorFlow Documentation](https://www.tensorflow.org/install/install_linux#nvidia_requirements_to_run_tensorflow_with_gpu_support).
 
 NOTE:
-* Make sure to use CUDA® Toolkit __8.0__. ([Helpful link](https://developer.nvidia.com/cuda-toolkit-archive))
-* Make sure to use cuDNN __v6.0__
+* Use CUDA® Toolkit __9.0__ with a compatible cuDNN version OR
+* Use CUDA® Toolkit __8.0__ with a compatible cuDNN version. ([Helpful link](https://developer.nvidia.com/cuda-toolkit-archive))
 
 ### Set the library path
 
@@ -70,16 +70,11 @@ $ sudo ldconfig
 ### Install tensorflow-gpu jni
 
 1. Make sure your GPU fulfills the requirements for TensorFlow and install CUDA and cudNN as described in [Installing TensorFlow](https://www.tensorflow.org/install/install_linux#nvidia_requirements_to_run_tensorflow_with_gpu_support)
-1. Download and extract the Java Native Interface (JNI) file by executing the following shell commands:
-```
-$ export FIJI_HOME=/path/to/Fiji.app  # Replace with the path to your Fiji installation
-$ mkdir -p ${FIJI_HOME}/lib/linux64/
-$ curl -L \
-   "https://storage.googleapis.com/tensorflow/libtensorflow/libtensorflow_jni-gpu-linux-x86_64-1.3.0.tar.gz" |
-   tar -xz -C ${FIJI_HOME}/lib/linux64
-$ chmod +w ${FIJI_HOME}/lib/linux64/*
-```
-See [Installing TensorFlow for Java](https://www.tensorflow.org/install/install_java) for additional information.
+Depending on your CUDA version, install one of the following update sites (as described above) to download the Java Native Interface (JNI) into your Fiji installation:
+- for CUDA 8: `http://sites.imagej.net/CSBDeep-CUDA8` (this will install TensorFlow GPU linux64 v. 1.4.1)
+- for CUDA 9: `http://sites.imagej.net/CSBDeep-CUDA9` (this will install TensorFlow GPU linux64 v. 1.6.0)
+
+See [Installing TensorFlow for Java](https://www.tensorflow.org/install/install_java) for additional information or if you want to download a different version.
 
 ### Multiple GPUs
 
