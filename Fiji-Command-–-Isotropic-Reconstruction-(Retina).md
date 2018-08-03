@@ -20,7 +20,7 @@ For this model, the image must be a 3D two-channel image with the axis X, Y, Cha
 
 ## Run the Command
 
-To run the model choose `Plugins > CSBDeep > Isotropic Reconstruction - Retina`. A new window with parameters will pop up.
+To run the model choose `Plugins > CSBDeep > Demo > Isotropic Reconstruction - Retina`. A new window with parameters will pop up.
 
 * __Number of tiles:__ Number of tiles the image is split into to prevent memory issues. Increase this value if the Fiji process uses too much memory and _Batch size_ is already at 1.
 * __Overlap between tiles:__ How much the tiles overlap. 32 is a good value to prevent border artifacts if _Number of tiles_ is greater than 1.
