@@ -20,7 +20,7 @@ For this model, the image must be a 3D grayscale image with the axis X, Y and Z.
 
 ## Run the Command
 
-To run the model choose `Plugins > CSBDeep > Surface Projection - Flywing`. A new window with parameters will pop up.
+To run the model choose `Plugins > CSBDeep > Demo > Surface Projection - Flywing`. A new window with parameters will pop up.
 
 * __Number of tiles:__ Number of tiles the image is split into to prevent memory issues. Increase this value if the Fiji process uses too much memory.
 * __Overlap between tiles:__ How much the tiles overlap. 32 is a good value to prevent border artifacts.
