@@ -22,17 +22,13 @@ Download Fiji from the [Fiji Download page](https://imagej.net/Fiji/Downloads) a
 
 ## GPU support
 
-Note: TensorFlow GPU in Java is currently only available on Linux.
-
 ### Install Requirements
 
-Install the NVIDIA requirements to run TensorFlow with GPU support as described in the [TensorFlow Documentation](https://www.tensorflow.org/install/install_linux#nvidia_requirements_to_run_tensorflow_with_gpu_support).
+Install the NVIDIA requirements to run TensorFlow with GPU support as described in the [TensorFlow Documentation](https://www.tensorflow.org/install/gpu).
 
-NOTE:
-* Use CUDA® Toolkit __9.0__ with a compatible cuDNN version OR
-* Use CUDA® Toolkit __8.0__ with a compatible cuDNN version. ([Helpful link](https://developer.nvidia.com/cuda-toolkit-archive))
+This includes the recent CUDA® Toolkit and cuDNN.
 
-### Set the library path
+### Set the library path (Linux only)
 
 There are two options to make CUDA visible to Fiji and TensorFlow:
 
@@ -67,16 +63,15 @@ Run `ldconfig` to make the new libraries available:
 $ sudo ldconfig
 ```
 
-### Install tensorflow-gpu jni
+### Install TensorFlow GPU native libraries
 
-1. Make sure your GPU fulfills the requirements for TensorFlow and install CUDA and cudNN as described in [Installing TensorFlow](https://www.tensorflow.org/install/install_linux#nvidia_requirements_to_run_tensorflow_with_gpu_support)
-Depending on your CUDA version, install one of the following update sites (as described above) to download the Java Native Interface (JNI) into your Fiji installation:
-- for CUDA 8: `http://sites.imagej.net/CSBDeep-CUDA8` (this will install TensorFlow GPU linux64 v. 1.4.1)
-- for CUDA 9: `http://sites.imagej.net/CSBDeep-CUDA9` (this will install TensorFlow GPU linux64 v. 1.6.0)
+1. Install one of the following update sites (as described above) to download the Java Native Interface (JNI) into your Fiji installation:
+- for Linux: `https://sites.imagej.net/CSBDeep-GPU-linux64-TF1.12.0`
+- for Windows: `https://sites.imagej.net/CSBDeep-GPU-win64-TF1.12.0`
 
-See [Installing TensorFlow for Java](https://www.tensorflow.org/install/install_java) for additional information or if you want to download a different version.
+See [Installing TensorFlow for Java](https://www.tensorflow.org/install/install_java) for additional information or if you want to download a different version. Until we improve the documentation of this part, please contact us in this case so we can help you with the setup.
 
-### Multiple GPUs
+### Multiple GPUs (Linux only)
 
 If you have multiple CUDA enabled GPUs you may want to set the environment variable `CUDA_VISIBLE_DEVICES` to specify the GPU which should be used.
 
