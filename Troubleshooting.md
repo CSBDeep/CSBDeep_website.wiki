@@ -6,10 +6,8 @@ Executing deep neural networks on big images is memory expensive. We have build 
 # Create an issue
 
 If encounter problems which aren't described in this wiki, you can open an issue in one of the GitHub repositories:
-* [Fiji Plugin Issues](https://github.com/frauzufall/CSBDeep_fiji/issues)
-* [Common Issues](https://github.com/mpicbg-csbd/CSBDeep/issues)
-
-TODO change links when moved
+* [Fiji Plugin Issues](https://github.com/CSBDeep/CSBDeep_fiji/issues)
+* [Common Issues](https://github.com/CSBDeep/CSBDeep/issues)
 
 # Tested setups
 
