@@ -11,7 +11,7 @@ Install and setup Fiji as described in the [Installation Instructions](CSBDeep-i
 
 ## Open an image
 
-Download [exemplary image data](http://csbdeep.bioimagecomputing.com/exemplary-image-data.zip) or use your own images for the following steps.
+Download [exemplary image data](https://csbdeep.bioimagecomputing.com/exemplary-image-data.zip) or use your own images for the following steps.
 
 Start Fiji and open an image by choosing a file on your computer.
 

@@ -21,7 +21,7 @@ Install and setup KNIME as described in the [Installation Instructions](CSBDeep-
 
 ## Download workflow
 
-Download the workflow [here](http://csbdeep.bioimagecomputing.com/CSBDeep_Denoising_Planaria.knwf).
+Download the workflow [here](https://csbdeep.bioimagecomputing.com/CSBDeep_Denoising_Planaria.knwf).
 
 ## Import workflow into KNIME
 
@@ -37,7 +37,7 @@ The "CSBDeep_Denoising_Planaria" workflow should now be in you KNIME Explorer. D
 
 ## Read data
 
-Download [exemplary image data](http://csbdeep.bioimagecomputing.com/exemplary-image-data.zip) or use your own images for the following steps.
+Download [exemplary image data](https://csbdeep.bioimagecomputing.com/exemplary-image-data.zip) or use your own images for the following steps.
 
 To load the data open the inner workflow of the "Read Data" meta node by double-clicking on the node or right-clicking and choosing Metanode->Open.
 
