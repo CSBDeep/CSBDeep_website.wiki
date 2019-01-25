@@ -3,15 +3,15 @@ This page helps you getting started with the KNIME workflow for the deconvolutio
 
 # About the workflow
 
- The workflow consists of the parts _Read Data_ and _Data Reconstruction_. Appart from that it is organized in `Metanodes` which contain workflows. You can open a Metanode and see the inner workflow by double-clicking on the node.
+ The workflow consists of the parts _Read Data_ and _Data Reconstruction_. Apart from that it is organized in `Metanodes` which contain workflows. You can open a Metanode and see the inner workflow by double-clicking on the node.
 
 [[/images/knime/workflow-tubulin.png|Workflow Deconvolution (Microtubules)]]
 
-* _Read Data:_ Loads some images and sets variables which control some flexible parts of the workflow like the normalization and tiling. If you want to execute the workflow on different data use the `Image Reader` node to load your images and adjust the values of the variables in the `Python Edit Variable (Labs)` node.
+* _Read Data:_ Loads some images and sets variables which control some flexible parts of the workflow like the normalization and tiling. If you want to execute the workflow on different data use the `Image Reader` node to load your images and adjust the values of the variables in the `Java Edit Variable` node.
 * _Data Reconstruction:_ Executes the model to reconstruct the data.
-  * _Data Preparation:_ Expands the image such that every dimension is a multiple of 4 and normalizes the image between the 3rd and 99.8th percentile (The percentiles can be changed in the `Python Edit Variable (Labs)` node).
-  * _Model Execution:_ Executes the model on batches of X-Y-planes. The batch-size can be changed in the Python Edit Variable (Labs) node. It is needed to change the batch-size if the Memory consumption is too high. (See [Out Of Memory Exception / High RAM usage](#out-of-memory-exception--high-ram-usage))
-  * _Cleaning Up:_ Removes the border by which the image was expanded in the Data Preparation step, adds the input image to the table and splits the prediction into intensity and scale.
+  * _Data Preparation:_ Expands the image such that every dimension is a multiple of 4 and normalizes the image between the 3rd and 99.8th percentile (The percentiles can be changed in the `Java Edit Variable` node).
+  * _Model Execution:_ Executes the model on batches of X-Y-planes. The batch-size can be changed in the `Java Edit Variable` node. It is needed to change the batch-size if the Memory consumption is too high. (See [Out Of Memory Exception / High RAM usage](#out-of-memory-exception--high-ram-usage))
+  * _Cleaning Up:_ Removes the border by which the image was expanded in the Data Preparation step and adds the input image to the table.
 
 
 # Try it
@@ -44,13 +44,13 @@ To load the data open the inner workflow of the "Read Data" meta node by double-
 
 Now, you need to configure the "Image Reader" node. You can either double-click on the node or select it and press <kbd>F6</kbd>.
 
-You will see a file browser where you can navigate on your computer and choose files by selecting them and clicking the "Add Selected" button. On the right side of the window, you can see which files will be loaded. Make sure all and only the files you want to load are listed and press the "OK" button.
+You will see a file browser where you can navigate through the files on your computer and choose files by selecting them and clicking the "Add Selected" button. On the right side of the window, you can see which files will be loaded. Select the `tubulin.tif` example image and press the "OK" button.
 
-Note: If your images are large it is likely that you will get memory issues. See [Out Of Memory Exception / High RAM usage](#out-of-memory-exception--high-ram-usage).
+Note: If you choose another very large image or if your computer is not as powerful it is likely that you will get memory issues. See [Out Of Memory Exception / High RAM usage](#out-of-memory-exception--high-ram-usage).
 
 [[/images/knime/tubulin/read-images-dialog.png|Image Reader Dialog]]
 
-All done. The KNIME workflow is now configured to read your images. You can close the "Read Data" workflow by closing the tab and return to the main workflow.
+All done. The KNIME workflow is now configured to read the example images. You can close the "Read Data" workflow by closing the tab and return to the main workflow.
 
 [[/images/knime/tubulin/close-read-data.png|Close Tab]]
 
@@ -65,11 +65,13 @@ All done. The KNIME workflow is now configured to read your images. You can clos
 
 1. Compare input and output: Right-click on the "Image Viewer" node and select "View: Image Viewer"
 2. Drag your mouse over the Image column and the Output_Intensity column to compare the input and output beside each other
-3. Select the 'Syncronize images?' checkbox if you want to scroll through the TIME dimension of both images simultaneously
+3. Select the 'Synchronize images?' checkbox if you want to scroll through the TIME dimension of both images simultaneously
 
 [[/images/knime/tubulin/compare-view.png|Compare View]]
 
 ## Extend the workflow
+
+You can use your CARE model by adding a new `TensorFlow Network Reader` node and configure it to load your model. The model can then be connected to the `Model Execution` Metanode.
 
 After the data reconstruction, you can use KNIME to process your images further. KNIME provides many nodes which can do sophisticated data analysis and image processing. You can modify and extend the workflow to solve your task.
 
@@ -85,9 +87,9 @@ More information on how to use KNIME can be found on their website:
 
 If the image processed at once is too large the model will allocate too much memory and fail with an out of memory exception or consume all the available system memory. The workflow solves this problem by processing the image slices in smaller batches.
 
-You can edit the number of slices per batch to fit your machine and data by editing the value of `batch_size` in the 'Python Edit Variable' node:
+You can edit the number of slices per batch to fit your machine and data by editing the value of `batch_size` in the `Java Edit Variable` node:
 
-[[/images/knime/tubulin/tiling-dialog.png|Python Edit Variable Dialog]]
+[[/images/knime/tubulin/tiling-dialog.png|Java Edit Variable Dialog]]
 
 Rules:
 * Decrease `batch_size` -> lower memory usage, slower execution
