@@ -11,5 +11,8 @@ The CSBDeep workflows depend on the following extensions that provide the needed
 * __KNIME Image Processing__
   * _Name:_ KNIME Image Processing
   * _Update Site:_ KNIME Community Contributions (3.7) - http://update.knime.com/community-contributions/trusted/3.7
+* __KNIME Image Processing - Deep Learning Extension__
+  * _Name:_ KNIME Image Processing - Deep Learning Extension
+  * _Update Site:_ KNIME Community Contributions (3.7) - http://update.knime.com/community-contributions/trusted/3.7
 
 To install KNIME Extensions go to `File > Install KNIME Extensions...`. Here you can find new software and install it in your KNIME installation. Search for the extensions above and install them.
