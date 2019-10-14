@@ -28,6 +28,11 @@ Install the NVIDIA requirements to run TensorFlow with GPU support as described 
 
 This includes the recent CUDA® Toolkit and cuDNN.
 
+#### Which specific CUDA and cuDNN versions to install?
+By default, CSBDeep for Fiji ships with `TensorFlow 1.12.0` which is compatible to `CUDA 9.0` and `cuDNN >= 7.2`.
+
+If you trained your model on a different TensorFlow version, running the model with with the default installation might fail. In this case, install CUDA and cuDNN matching your training scenario and choose a specific TensorFlow version via `Edit > Options > TensorFlow...`.
+
 ### Set the library path (Linux only)
 
 There are two options to make CUDA visible to Fiji and TensorFlow:
@@ -65,11 +70,21 @@ $ sudo ldconfig
 
 ### Install TensorFlow GPU native libraries
 
-1. Install one of the following update sites (as described above) to download the Java Native Interface (JNI) into your Fiji installation:
-- for Linux: `https://sites.imagej.net/CSBDeep-GPU-linux64-TF1.12.0`
-- for Windows: `https://sites.imagej.net/CSBDeep-GPU-win64-TF1.12.0`
+Short version:
+1. Open `Edit > Options > TensorFlow...`
+- Choose the TensorFlow version matching your system
+- Wait until the library is downloaded and installed (a popup will tell you when it's done)
+- Restart Fiji
 
-See [Installing TensorFlow for Java](https://www.tensorflow.org/install/install_java) for additional information or if you want to download a different version. Until we improve the documentation of this part, please contact us in this case so we can help you with the setup.
+[[/images/fiji/tensorflow-installer.png|Edit > Options > TensorFlow...]]
+
+You can for example switch from CPU to GPU by finding the option which is already selected (in the screenshot, `TF 1.12.0 CPU`) and choose the same TensorFlow version but with GPU support (e.g. `TF 1.12.0 GPU`).  
+
+The CUDA and CuDNN versions displayed are there to help you setup the right environment.
+
+You can also use the filters on the top of the display to filter for a specific TensorFlow or CUDA version or to only list libraries with GPU support.
+
+Is something not working? Please [contact us](mailto:frauzufall@mpi-cbg.de) and we will help you figure it out!
 
 ### Multiple GPUs (Linux only)
 
@@ -108,4 +123,3 @@ $ export CUDA_VISIBLE_DEVICES=1
 ```
 
 See the [CUDA Programming Guide](http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html#env-vars) for more information.
-
