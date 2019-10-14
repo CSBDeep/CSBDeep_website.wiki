@@ -70,11 +70,10 @@ $ sudo ldconfig
 
 ### Install TensorFlow GPU native libraries
 
-Short version:
 1. Open `Edit > Options > TensorFlow...`
-- Choose the TensorFlow version matching your system
-- Wait until the library is downloaded and installed (a popup will tell you when it's done)
-- Restart Fiji
+2. Choose the TensorFlow version matching your system
+3. Wait until the library is downloaded and installed (a popup will tell you when it's done)
+4. Restart Fiji
 
 [[/images/fiji/tensorflow-installer.png|Edit > Options > TensorFlow...]]
 
