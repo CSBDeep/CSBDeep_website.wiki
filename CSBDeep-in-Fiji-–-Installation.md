@@ -9,7 +9,7 @@ Download Fiji from the [Fiji Download page](https://imagej.net/Fiji/Downloads) a
   [[/images/fiji/update-menu.png|Update... Menu]]
 
 2. Open the update manager by clicking `Manage update sites`
-3. Add an update site with the URL `http://sites.imagej.net/CSBDeep/` and the Name `CSBDeep` and close the 'Manage update sites' window again
+3. Scroll to `CSBDeep`, mark the checkbox and close the 'Manage update sites' window again
 
   [[/images/fiji/update-sites.png|Add update site]]
 
