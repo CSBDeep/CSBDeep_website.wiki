@@ -29,7 +29,7 @@ Install the NVIDIA requirements to run TensorFlow with GPU support as described 
 This includes the recent CUDA® Toolkit and cuDNN.
 
 #### Which specific CUDA and cuDNN versions to install?
-By default, CSBDeep for Fiji ships with `TensorFlow 1.12.0` which is compatible to `CUDA 9.0` and `cuDNN >= 7.2`.
+By default, CSBDeep for Fiji ships with `TensorFlow 1.15.0` which is compatible to `CUDA 10.1` and `cuDNN >= 7.5.1`.
 
 If you trained your model on a different TensorFlow version, running the model with with the default installation might fail. In this case, install CUDA and cuDNN matching your training scenario and choose a specific TensorFlow version via `Edit > Options > TensorFlow...`.
 
